@@ -1,0 +1,3 @@
+#!/bin/sh
+# count — lines, words, bytes
+exec wc "$@"

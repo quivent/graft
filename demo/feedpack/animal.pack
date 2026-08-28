@@ -1,0 +1,4 @@
+graft-pack	1
+desc	Feed a specific animal
+obj	dog	build/dog.dylib	Feed dogs
+obj	cat	build/cat.dylib	Feed cats

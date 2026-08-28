@@ -1,0 +1,8 @@
+#!/usr/bin/env perl
+# wrap — reflow stdin to a column width
+use strict; use warnings; use Text::Wrap qw(wrap $columns);
+$columns = 72;
+if (@ARGV && ($ARGV[0] eq '-w' || $ARGV[0] eq '--width')) { shift; $columns = shift // 72 }
+elsif (@ARGV && $ARGV[0] =~ /^-(h|-help)$/) { print "usage: wrap [-w N]   reflow stdin\n"; exit 0 }
+local $/; my $all = <STDIN>;
+for my $p (split /\n\s*\n/, $all) { next unless $p =~ /\S/; print wrap('', '', $p), "\n\n" }

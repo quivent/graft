@@ -1,0 +1,7 @@
+graft-pack	1
+desc	Text munging
+origin	jay/textpack@v1
+leaf	count	bin/count	Lines, words and bytes
+leaf	wrap	bin/wrap	Reflow stdin to a column width
+leaf	rot13	bin/rot13	Rot13 stdin (native binary)
+node	case	case/graft.pack	Upper and lower casing

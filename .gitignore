@@ -1,0 +1,6 @@
+/target
+bit/build/
+*.o
+*.dylib
+*.pdf
+.DS_Store

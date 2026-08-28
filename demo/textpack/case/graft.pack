@@ -1,0 +1,4 @@
+graft-pack	1
+desc	Upper and lower casing
+leaf	upper	bin/upper	Uppercase stdin
+leaf	lower	bin/lower	Lowercase stdin

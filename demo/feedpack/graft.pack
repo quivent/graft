@@ -1,0 +1,5 @@
+graft-pack	1
+desc	Feed the animals
+origin	demo/feed@v1
+node	animal	animal.pack	Feed a specific animal
+obj	list	build/list.dylib	List the animals you can feed
